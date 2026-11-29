@@ -8,7 +8,7 @@
 
 stdenv.mkDerivation rec {
   pname = "kreative-kore-fonts${lib.optionalString makeNerdFont "-nerdfont"}";
-  version = "2026-05-08";
+  version = "2026-09-21";
 
   dontUnpack = true;
 
@@ -16,31 +16,31 @@ stdenv.mkDerivation rec {
 
   constructium = fetchzip {
     url = "https://github.com/kreativekorp/open-relay/releases/download/${version}/Constructium.zip";
-    hash = "sha256-G1Bu9feDFosum44r3QgNqIkClf5QkSBBnIY9gXbHHWU=";
+    hash = "sha256-5HUspotwgHylaD0gjaZvzQyb7h2Rbk42eMyd80J1frE=";
     stripRoot = false;
   };
 
   fairfax = fetchzip {
     url = "https://github.com/kreativekorp/open-relay/releases/download/${version}/Fairfax.zip";
-    hash = "sha256-6wwC12ATWapSCCcLMs5d478kFE6NAZRLwpzOw2G9OZo=";
+    hash = "sha256-sP/uVBHFfo/s6IiqWYODpN+hchgAHoYXOyWa4pmdit4=";
     stripRoot = false;
   };
 
   fairfaxHD = fetchzip {
     url = "https://github.com/kreativekorp/open-relay/releases/download/${version}/FairfaxHD.zip";
-    hash = "sha256-9AMveEqFx9rdxYI5d4sbVZj7QJtH9ImelOfOqlDZ5UI=";
+    hash = "sha256-ryCztwE/tRMMn7PqsmsLZjeWdgbfn6plfh34ATiQ8gM=";
     stripRoot = false;
   };
 
   kreativeSquare = fetchzip {
     url = "https://github.com/kreativekorp/open-relay/releases/download/${version}/KreativeSquare.zip";
-    hash = "sha256-4yfv0VAhhDHvpqMoFbjezhwPc+UGFvR1YQjAJiuWCH0=";
+    hash = "sha256-ZuRdRbO4ekSEi1vXMA14DlHgT9eY1V8xQ/veK5C+690=";
     stripRoot = false;
   };
 
   installPhase = ''
     export FONT_DIR=$out/share/fonts
-    mkdir -p $out/share/fonts
+    mkdir -p $FONT_DIR
     cp $constructium/*.ttf $FONT_DIR
     cp $fairfax/*.ttf $FONT_DIR
     cp $fairfaxHD/*.ttf $FONT_DIR
