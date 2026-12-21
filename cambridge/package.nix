@@ -10,13 +10,13 @@
 
 stdenv.mkDerivation rec {
   pname = "cambridge";
-  version = "0.4.4.3";
+  version = "0.4.5";
 
   src = fetchFromGitHub {
     owner = "cambridge-stacker";
     repo = "cambridge";
     rev = "v${version}";
-    hash = "sha256-cefqObSaUdaVCfddtiCju9Aj3uT69h3w1741rpkzwvE=";
+    hash = "sha256-w/BszkRElbl1gqfa2Ljp8CPEiMgjFebXr0Yc0o/va4c=";
   };
 
   buildInputs = [
