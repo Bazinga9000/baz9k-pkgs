@@ -140,11 +140,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797883931,
-        "narHash": "sha256-duZXj0Ms/+pjB4q2+l5l0ueJaCuhc5TRWWmTRgLf0zA=",
+        "lastModified": 1798740190,
+        "narHash": "sha256-eb+jjw4Bx4T9U6xZcbKdu/TMmD0amwYM01WJDNv0Im8=",
         "owner": "uiua-lang",
         "repo": "uiua",
-        "rev": "9f9d2ba1e8a94932a434b047eed5d6676de7eca2",
+        "rev": "b33554e40debc442d33b54b1c394615065a37d1c",
         "type": "github"
       },
       "original": {
